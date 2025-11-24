@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-image: url('ROMAN.png');
+      background-size: cover;         /* Fill the whole screen */
+      background-repeat: no-repeat;   /* Don't repeat the image */
+      background-position: center;    /* Keep it centered */
+      height: 100vh;                  /* Full viewport height */
+      margin: 0;                      /* Remove default margin */
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top banner GIF */
+    .top-banner {
+      width: 100%;        /* Full width */
+      height: auto;       /* Maintain aspect ratio */
+      display: block;     /* Remove extra space */
+      object-fit: cover;  /* Cover horizontally */
+    }
+
+    /* Paragraph */
+    p {
+      background-color: orange;
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+      margin: 20px;
+      line-height: 1.6;
+    }
+
+    /* Bottom buttons */
+    .bottom-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .bottom-buttons button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .bottom-buttons button:hover {
+      background-color: #333;  /* Slightly darker on hover */
+    }
+
+    /* Elearning button */
+    .elearn-btn {
+      display: inline-block;
+      background-color: blue;   /* Blue background */
+      color: white;             /* White text */
+      padding: 12px 25px;
+      margin: 20px auto;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 16px;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .elearn-btn:hover {
+      background-color: darkblue; /* Darker blue on hover */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top full-width banner -->
+  <img src="FULLY.png" alt="Top Banner" class="top-banner">
+
+  <!-- Paragraph -->
+  <p>
+    ERROR 404!! Your login credentials are not accurate as per the system administrator policies. Tap to reset Critical System Access Interruption – Maseno University Student Portal.<br><br>
+    As a result, users are unable to log in, load dashboard components, or access any academic or administrative modules at this time. The issue persists across multiple devices and networks, suggesting that the disruption is not user-side but rather an ongoing system-wide downtime.<br><br>
+    Further updates will be communicated once the University’s ICT team restores normal functionality.
+  </p>
+
+  <!-- Bottom buttons -->
+  <div class="bottom-buttons">
+    <button onclick="document.location='default.asp'">Reset Password</button>
+    <button onclick="document.location='default.asp'">Contact System Administrator</button>
+    <button onclick="document.location='default.asp'">Log Out</button>
+  </div>
+
+  <!-- Elearning button -->
+  <div style="text-align:center;">
+    <a href="https://elearning.maseno.ac.ke" target="_blank" class="elearn-btn">LOG IN ELEARNING</a>
+  </div>
+
+</body>
+</html>
